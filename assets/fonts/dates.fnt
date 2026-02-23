@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<font>
+  <info face="Impact" size="32" bold="0" italic="0" charset="ANSI" unicode="0" stretchH="100" smooth="1" aa="1" padding="10,10,10,10" spacing="2,2" outline="0"/>
+  <common lineHeight="32" base="27" scaleW="256" scaleH="256" pages="1" packed="0" alphaChnl="1" redChnl="0" greenChnl="0" blueChnl="0"/>
+  <pages>
+    <page id="0" file="dates_0.png" />
+  </pages>
+  <chars count="41">
+    <char id="32" x="146" y="204" width="23" height="21" xoffset="-11" yoffset="21" xadvance="4" page="0" chnl="15" />
+    <char id="44" x="93" y="204" width="24" height="27" xoffset="-10" yoffset="13" xadvance="4" page="0" chnl="15" />
+    <char id="46" x="119" y="204" width="25" height="24" xoffset="-10" yoffset="13" xadvance="5" page="0" chnl="15" />
+    <char id="48" x="106" y="42" width="33" height="40" xoffset="-10" yoffset="-3" xadvance="13" page="0" chnl="15" />
+    <char id="49" x="138" y="84" width="30" height="40" xoffset="-11" yoffset="-3" xadvance="10" page="0" chnl="15" />
+    <char id="50" x="141" y="42" width="33" height="40" xoffset="-10" yoffset="-3" xadvance="13" page="0" chnl="15" />
+    <char id="51" x="176" y="42" width="33" height="40" xoffset="-10" yoffset="-3" xadvance="13" page="0" chnl="15" />
+    <char id="52" x="76" y="0" width="34" height="40" xoffset="-11" yoffset="-3" xadvance="12" page="0" chnl="15" />
+    <char id="53" x="211" y="42" width="33" height="40" xoffset="-10" yoffset="-3" xadvance="13" page="0" chnl="15" />
+    <char id="54" x="112" y="0" width="34" height="40" xoffset="-10" yoffset="-3" xadvance="14" page="0" chnl="15" />
+    <char id="55" x="105" y="84" width="31" height="40" xoffset="-11" yoffset="-3" xadvance="10" page="0" chnl="15" />
+    <char id="56" x="0" y="84" width="33" height="40" xoffset="-10" yoffset="-3" xadvance="13" page="0" chnl="15" />
+    <char id="57" x="148" y="0" width="34" height="40" xoffset="-10" yoffset="-3" xadvance="14" page="0" chnl="15" />
+    <char id="58" x="66" y="206" width="25" height="33" xoffset="-10" yoffset="4" xadvance="5" page="0" chnl="15" />
+    <char id="65" x="184" y="0" width="34" height="40" xoffset="-12" yoffset="-3" xadvance="12" page="0" chnl="15" />
+    <char id="68" x="220" y="0" width="34" height="40" xoffset="-10" yoffset="-3" xadvance="14" page="0" chnl="15" />
+    <char id="70" x="170" y="84" width="30" height="40" xoffset="-10" yoffset="-3" xadvance="10" page="0" chnl="15" />
+    <char id="74" x="202" y="84" width="29" height="40" xoffset="-11" yoffset="-3" xadvance="8" page="0" chnl="15" />
+    <char id="77" x="0" y="0" width="38" height="40" xoffset="-10" yoffset="-3" xadvance="18" page="0" chnl="15" />
+    <char id="78" x="0" y="42" width="34" height="40" xoffset="-10" yoffset="-3" xadvance="14" page="0" chnl="15" />
+    <char id="79" x="40" y="0" width="34" height="40" xoffset="-10" yoffset="-3" xadvance="14" page="0" chnl="15" />
+    <char id="82" x="35" y="84" width="33" height="40" xoffset="-10" yoffset="-3" xadvance="13" page="0" chnl="15" />
+    <char id="83" x="71" y="42" width="33" height="40" xoffset="-10" yoffset="-3" xadvance="13" page="0" chnl="15" />
+    <char id="97" x="75" y="166" width="33" height="36" xoffset="-10" yoffset="1" xadvance="13" page="0" chnl="15" />
+    <char id="98" x="36" y="42" width="33" height="40" xoffset="-10" yoffset="-3" xadvance="13" page="0" chnl="15" />
+    <char id="99" x="215" y="164" width="32" height="36" xoffset="-10" yoffset="1" xadvance="12" page="0" chnl="15" />
+    <char id="100" x="70" y="84" width="33" height="40" xoffset="-10" yoffset="-3" xadvance="13" page="0" chnl="15" />
+    <char id="101" x="40" y="168" width="33" height="36" xoffset="-10" yoffset="1" xadvance="13" page="0" chnl="15" />
+    <char id="102" x="0" y="126" width="29" height="40" xoffset="-11" yoffset="-3" xadvance="7" page="0" chnl="15" />
+    <char id="103" x="96" y="126" width="33" height="38" xoffset="-10" yoffset="1" xadvance="13" page="0" chnl="15" />
+    <char id="108" x="31" y="126" width="27" height="40" xoffset="-10" yoffset="-3" xadvance="7" page="0" chnl="15" />
+    <char id="109" x="198" y="126" width="39" height="36" xoffset="-10" yoffset="1" xadvance="19" page="0" chnl="15" />
+    <char id="110" x="110" y="166" width="33" height="36" xoffset="-10" yoffset="1" xadvance="13" page="0" chnl="15" />
+    <char id="111" x="145" y="166" width="33" height="36" xoffset="-10" yoffset="1" xadvance="13" page="0" chnl="15" />
+    <char id="112" x="131" y="126" width="33" height="38" xoffset="-10" yoffset="1" xadvance="13" page="0" chnl="15" />
+    <char id="114" x="34" y="206" width="30" height="36" xoffset="-10" yoffset="1" xadvance="9" page="0" chnl="15" />
+    <char id="116" x="166" y="126" width="30" height="38" xoffset="-11" yoffset="-1" xadvance="8" page="0" chnl="15" />
+    <char id="117" x="180" y="166" width="33" height="36" xoffset="-10" yoffset="1" xadvance="13" page="0" chnl="15" />
+    <char id="118" x="0" y="206" width="32" height="36" xoffset="-12" yoffset="1" xadvance="10" page="0" chnl="15" />
+    <char id="119" x="0" y="168" width="38" height="36" xoffset="-12" yoffset="1" xadvance="16" page="0" chnl="15" />
+    <char id="121" x="60" y="126" width="34" height="38" xoffset="-12" yoffset="1" xadvance="11" page="0" chnl="15" />
+  </chars>
+  <kernings count="30">
+    <kerning first="121" second="118" amount="1" />
+    <kerning first="121" second="116" amount="1" />
+    <kerning first="121" second="102" amount="1" />
+    <kerning first="119" second="121" amount="1" />
+    <kerning first="119" second="102" amount="1" />
+    <kerning first="118" second="121" amount="1" />
+    <kerning first="118" second="116" amount="1" />
+    <kerning first="118" second="102" amount="1" />
+    <kerning first="50" second="52" amount="-1" />
+    <kerning first="116" second="121" amount="1" />
+    <kerning first="52" second="49" amount="-1" />
+    <kerning first="116" second="46" amount="1" />
+    <kerning first="53" second="49" amount="-1" />
+    <kerning first="53" second="50" amount="-1" />
+    <kerning first="53" second="55" amount="-1" />
+    <kerning first="116" second="44" amount="1" />
+    <kerning first="114" second="46" amount="-2" />
+    <kerning first="55" second="49" amount="1" />
+    <kerning first="114" second="44" amount="-2" />
+    <kerning first="55" second="52" amount="-1" />
+    <kerning first="102" second="121" amount="1" />
+    <kerning first="102" second="119" amount="1" />
+    <kerning first="65" second="44" amount="1" />
+    <kerning first="65" second="46" amount="1" />
+    <kerning first="102" second="118" amount="1" />
+    <kerning first="65" second="65" amount="1" />
+    <kerning first="65" second="74" amount="1" />
+    <kerning first="70" second="65" amount="-1" />
+    <kerning first="70" second="46" amount="-1" />
+    <kerning first="70" second="44" amount="-1" />
+  </kernings>
+</font>

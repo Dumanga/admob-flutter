@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <!-- REMOVE THE RECAPTCHA LINK WHEN BUILDING TO NORMAL IMI PUBLISHING -->
+    <script id="script"
+        src="https://www.google.com/recaptcha/api.js?render=6LcUYBkbAAAAAKWneN1Wo564SV035O6DKVrZg0Se"></script>
+    <meta charset="utf-8" />
+    <title>Blade Hit</title>
+    <style type="text/css" media="screen, print">
+        body {
+            overflow: hidden;
+            background: #000000;
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            margin: auto;
+            display: flex;
+        }
+    </style>
+
+    <style>
+        .banner_ad {
+            display: none;
+            position: absolute;
+            text-align: center;
+            margin: none;
+            border: none;
+            z-index: 1;
+            transform: translate(-50%, 0);
+        }
+    </style>
+
+    <style>
+        .native_banner_ad {
+            display: none;
+            position: absolute;
+            text-align: center;
+            margin: none;
+            border: none;
+            z-index: 2;
+            transform: translate(-50%, 0);
+        }
+    </style>
+
+    <style>
+        .social_bar_ad {
+            display: none;
+            position: absolute;
+            text-align: center;
+            margin: none;
+            border: none;
+            z-index: 3;
+            transform: translate(-50%, 0);
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <iframe id="banner_advert" src="" class="banner_ad" title="Banner Advertisement">
+
+    </iframe>
+
+    <iframe id="native_banner_advert" src="" class="native_banner_ad" title="Native Banner Advertisement">
+
+    </iframe>
+
+    <iframe id="social_bar_advert" src="" class="social_bar_ad" title="Social Bar Advertisement">
+
+    </iframe>
+
+    <script id="shader" type="shader">
+
+                precision mediump float;
+            
+                varying vec2 vTextureCoord;
+                uniform sampler2D uSampler;
+                uniform vec2 dimensions;
+                uniform vec4 filterArea;
+                uniform float offVal;
+                uniform bool enabled;
+                uniform bool grayscale;
+                uniform float grayval;
+                
+        
+                void main(){
+                    gl_FragColor = texture2D(uSampler, vTextureCoord);
+        
+                    if(enabled)
+                    {
+                        gl_FragColor = vec4(texture2D(uSampler, vTextureCoord+vec2(0,-offVal)).r,texture2D(uSampler, vTextureCoord+vec2(offVal,0)).g,texture2D(uSampler, vTextureCoord+vec2(-offVal,0)).b,0.0);
+                    }
+                    
+                    else if(grayscale)
+                    {
+                        float grey = 0.3*texture2D(uSampler, vTextureCoord).r + 0.59*texture2D(uSampler, vTextureCoord).g + 0.11*texture2D(uSampler, vTextureCoord).b;
+        
+                        gl_FragColor = vec4(
+                            texture2D(uSampler, vTextureCoord).r*grayval + grey*(1.0-grayval),
+                            texture2D(uSampler, vTextureCoord).g*grayval + grey*(1.0-grayval),
+                            texture2D(uSampler, vTextureCoord).b*grayval + grey*(1.0-grayval),
+                            1.0
+                        );
+                        
+                    }           
+                }
+            
+    </script>
+
+    
+        <script src="bundle.js"></script>
+        
+
+
+            <script>
+
+                function getData({ACCESS_TOKEN, USER_ID, USER_IMAGE, HIGH_SCORE}) {
+                    EntryPoint.getTokens(ACCESS_TOKEN, USER_ID, USER_IMAGE, HIGH_SCORE);
+                }
+            </script>
+
+            <!-- Banner 320 x 50 -->
+            <!-- <script
+                type="text/javascript"> 	atOptions = { 'key': '483520bdc598f2b5414ffa20d322be40', 'format': 'iframe', 'height': 50, 'width': 320, 'params': {} }; </script>
+            <script type="text/javascript"
+                src="//www.highperformanceformat.com/483520bdc598f2b5414ffa20d322be40/invoke.js"></script> -->
+
+            <!-- Social Bar -->
+            <!-- <script type='text/javascript'
+                src='//pl25775986.profitablecpmrate.com/ed/f7/7d/edf77de0bc7013df5470cacbc84b03e6.js'></script> -->
+
+            <!-- Native Banner -->
+            <!-- <script async="async" data-cfasync="false"
+                src="//pl25776013.profitablecpmrate.com/7b0f87dc52067756e950c8b7bbeb4084/invoke.js"></script>
+            <div id="container-7b0f87dc52067756e950c8b7bbeb4084"></div> -->
+
+
+            <!-- <div class="tutorial-container">
+                <iframe class="tutorial-container__iframe" src="https://www.youtube.com/embed/FoMlSB6ftQg?rel=0" frameborder="0"
+                    allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <div class="tutorial-container__controls">
+                    <button class="button">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 2000"><path d="M1805.8 969.5H192.1v61c0 446.5 361.6 808.1 808.1 808.1s808.1-361.6 808.1-808.1v-61h-2.5z" fill="#7c0009"/><circle cx="999.8" cy="969.5" r="808.1" fill="#ed1c24"/><path d="M1149.9 980.1l220.7-220.7c24.8-24.8 24.8-65.3 0-90.5l-59.6-59.6c-24.8-24.8-65.3-24.8-90.5 0L999.8 830 779.1 609.3c-24.8-24.8-65.3-24.8-90.5 0L629 668.9c-24.8 24.8-24.8 65.3 0 90.5l220.7 220.7L629 1200.9c-24.8 24.8-24.8 65.3 0 90.5l59.6 59.6c24.8 24.8 65.3 24.8 90.5 0l220.7-220.7 220.7 220.7c24.8 24.8 65.3 24.8 90.5 0l59.6-59.6c24.8-24.8 24.8-65.3 0-90.5l-220.7-220.8z" opacity=".72" fill="#7c0009"/><path d="M1149.9 951.7L1370.7 731c24.8-24.8 24.8-65.3 0-90.5l-59.6-59.6c-24.8-24.8-65.3-24.8-90.5 0L999.8 801.6 779.1 580.9c-24.8-24.8-65.3-24.8-90.5 0L629 640.5c-24.8 24.8-24.8 65.3 0 90.5l220.7 220.7L629 1172.5c-24.8 24.8-24.8 65.3 0 90.5l59.6 59.6c24.8 24.8 65.3 24.8 90.5 0l220.7-220.7 220.7 220.7c24.8 24.8 65.3 24.8 90.5 0l59.6-59.6c24.8-24.8 24.8-65.3 0-90.5l-220.7-220.8z" fill="#fff"/></svg>                    </button>
+                </div>
+            </div> -->
+            <!-- app bundle will be injected here -->
+</body>
+
+</html>
